@@ -150,9 +150,9 @@ The architecture can later be extended with ML-based scoring if needed.
 ### Installation
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Sortedsinghal/outfit-recommender.git
 cd outfit-recommender
-npm install 
+npm install
 ```
 
 ### Start Server
